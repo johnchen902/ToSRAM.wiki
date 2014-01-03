@@ -15,10 +15,12 @@ Since the usage of the user interface of ToSRAM is not so obvious, I'll document
     3. Drag and drop to modify strategy priority.
     4. Drag a strategy and drop onto "Add" (which becomes "Remove" when you drag) to remove it.
     5. Double-click a strategy to modify its settings.
-5. Click "Next" to compute. Click "Interrupt" if the compution takes too long (*it usually does*).
+5. Click "Next" to compute. Click "Interrupt" if the compution takes too long.
 6. The computed path and final runemap is shown on the screen.
     1. Click "Next" and the computer will automatically move the stones. **Do not move your mouse until computer has finished moving.** After that, go to step 3.
     2. Click "Back" if you are not satisfied and wish to change settings or do something else. Go to step 3 or 4.
+
+    ![tosram-v0.1-2014-01-03 screenshot](https://f.cloud.github.com/assets/5734324/1837305/df86b42e-7426-11e3-993e-2e0f030eddad.png)
 
 ---
 
